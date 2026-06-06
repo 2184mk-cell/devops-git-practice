@@ -1,1 +1,1 @@
-This is a git command file.
+This is a git command file
